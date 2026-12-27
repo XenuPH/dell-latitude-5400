@@ -24,6 +24,10 @@ The archive has redacted the SMBIOS serial number, MLB, ROM, and SystemUUID in b
 
 Results vary with the laptop’s hardware revision and installed components. This repository does not claim that every feature works on every Latitude 5400. Treat the EFI as a starting point and verify sleep, audio, Wi-Fi, Bluetooth, trackpad, HDMI, and card reader support on your machine.
 
-## Safety
+## License and disclaimer
 
-Installing macOS or changing boot and firmware settings can make a machine temporarily unbootable or erase data. Keep a recovery path and a full backup. This configuration is provided without a guarantee of compatibility.
+This repository is shared free of charge and is not offered for sale by its maintainers. This notice does not grant rights to Apple software, Apple trademarks, or third-party components. Those materials remain subject to their owners’ terms and applicable licenses. Review the [current Apple software license agreements](https://www.apple.com/legal/sla/) before using Apple software. This repository does not replace or override those terms.
+
+The EFI and documentation are provided “as is,” without warranties, to the extent permitted by law. Compatibility and successful booting are not guaranteed. Use them at your own risk, keep backups, and maintain a recovery method. To the extent permitted by law, the maintainers disclaim liability for data loss, failed boot, or device damage resulting from use of this repository.
+
+No separate license is granted for this repository. Public availability does not authorize sale or unrestricted redistribution; third-party components may have their own license terms.
