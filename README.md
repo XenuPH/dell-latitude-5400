@@ -30,4 +30,4 @@ This repository is shared free of charge and is not offered for sale by its main
 
 The EFI and documentation are provided “as is,” without warranties, to the extent permitted by law. Compatibility and successful booting are not guaranteed. Use them at your own risk, keep backups, and maintain a recovery method. To the extent permitted by law, the maintainers disclaim liability for data loss, failed boot, or device damage resulting from use of this repository.
 
-No separate license is granted for this repository. Public availability does not authorize sale or unrestricted redistribution; third-party components may have their own license terms.
+No separate license is granted for repository-specific materials. GitHub’s terms still govern viewing and forking of this public repository; they do not give broader permission from the maintainers to sell or redistribute these materials. Third-party components remain subject to their own licenses. This notice is not a guarantee against claims or legal liability.
